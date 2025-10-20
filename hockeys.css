@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* head line color */
+.headline-color{
+    color: #131318;
+}
+/* details color */
+.describe-color{
+    color: #13131899;
+}
+/* font-family */
+.manrope{
+  font-family: "Manrope", sans-serif;
+}
+.menu> li:hover{
+  color: #FF4240;
+}

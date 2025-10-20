@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hockeys</title>
+
+    <!-- google font family links -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <!--tailwind links  -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- daisyUI links -->
+      <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+      <!-- css files links -->
+       <link rel="stylesheet" href="hockeys.css">
+</head>
+<body class="manrope">
+    <header class="container mx-auto mt-10 relative mb-12 md:px-10 px-2">
+        <nav class="mb-10">
+            <div class="navbar bg-base-100">
+            <div class="navbar-start">
+                <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                </div>
+                <ul
+                    tabindex="0"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2">
+                    <li><a>Item 1</a></li>
+                    <li><a>Item 1</a></li>
+                    <li><a>Item 1</a></li>
+                    <li><a>Item 1</a></li>
+                    <li><a>Item 3</a></li>
+                </ul>
+                </div>
+                <a class="btn btn-ghost text-xl md:text-4xl font-extrabold">Hockey<span class="text-red-500">'</span>s </a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1">
+                    <li class="hover:text-[#FF4240]"><a>Home</a></li>
+                    <li><a>About</a></li>
+                    <li><a>Pages</a></li>
+                    <li><a>Blog</a></li>
+                    <li><a>Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end">
+                <a class="btn bg-[#FF4240] text-white">Get Ticket</a>
+            </div>
+            </div>
+        </nav>
+        <img src="Images/1.png" alt="" class="md:absolute max-w-full h-[400px]  md:h-[550px] ">
+        <div class="carousel max-w-full md:h-[550px]">    
+            <!-- slider-1 --> 
+            <div id="slide1" class="carousel-item flex-col-reverse md:flex-row md:relative w-full justify-center items-center gap-7 md:justify-end md:items-end mt-3">
+                
+                <div class="bg-black w-full md:max-w-[500px] rounded-lg md:mb-5 m-0 md:mr-10 p-4">
+                    <h3 class="font-extrabold text-2xl text-white">Meet all the horses from the feild</h3>
+                    <p class="text-[#FFFFFF99]">play of hockey is the best game for the physical exercise.this is very nesessary for us and our nations. </p>
+                </div>
+                <div class="md:absolute left-5 right-5 md:top-3//4 bottom-4 flex gap-4">
+                    <a href="#slide4" class="btn btn-circle text-white bg-black">❮</a>
+                    <a href="#slide2" class="btn btn-circle text-white bg-black">❯</a>
+                </div>
+            </div>
+            <!-- slide-2 -->
+            <div id="slide2" class="carousel-item flex-col-reverse md:flex-row md:relative w-full justify-center items-center gap-7 md:justify-end md:items-end mt-3">
+                <div class="bg-black w-full md:max-w-[500px] rounded-lg md:mb-5 m-0 md:mr-10 p-4">
+                    <h3 class="font-extrabold text-2xl text-white">Play with yourself to test you</h3>
+                    <p class="text-[#FFFFFF99]">play of hockey is the best game for the physical exercise.this is very nesessary for us and our nations. </p>
+                </div>
+                <div class="md:absolute left-5 right-5 md:top-3//4 bottom-4 flex gap-4">
+                    <a href="#slide1" class="btn btn-circle text-white bg-black">❮</a>
+                    <a href="#slide3" class="btn btn-circle text-white bg-black">❯</a>
+                </div>
+            </div>
+            <!-- slide-3 -->
+            <div id="slide3" class="carousel-item flex-col-reverse md:flex-row md:relative w-full justify-center items-center gap-7 md:justify-end md:items-end mt-3">
+                <div class="bg-black w-full md:max-w-[500px] rounded-lg md:mb-5 m-0 md:mr-10 p-4">
+                    <h3 class="font-extrabold text-2xl text-white">Practice Matches</h3>
+                    <p class="text-[#FFFFFF99]">play of hockey is the best game for the physical exercise.this is very nesessary for us and our nations. </p>
+                </div>
+                <div class="md:absolute left-5 right-5 md:top-3//4 bottom-4 flex gap-4">
+                    <a href="#slide2" class="btn btn-circle text-white bg-black">❮</a>
+                    <a href="#slide4" class="btn btn-circle text-white bg-black">❯</a>
+                </div>
+            </div>
+            <!-- slide-4 -->
+            <div id="slide4" class="carousel-item flex-col-reverse md:flex-row md:relative w-full justify-center items-center gap-7 md:justify-end md:items-end mt-3">
+                <div class="bg-black w-full md:max-w-[500px] rounded-lg md:mb-5 m-0 md:mr-10 p-4">
+                    <h3 class="font-extrabold text-2xl text-white">To be prepare for next</h3>
+                    <p class="text-[#FFFFFF99]">play of hockey is the best game for the physical exercise.this is very nesessary for us and our nations. </p>
+                </div>
+                <div class="md:absolute left-5 right-5 md:top-3//4 bottom-4 flex gap-4">
+                    <a href="#slide3" class="btn btn-circle text-white bg-black">❮</a>
+                    <a href="#slide1" class="btn btn-circle text-white bg-black">❯</a>
+                    </div>
+            </div>
+        </div>
+    </header>
+    <main class="container mx-auto  mb-12 px-2 md:px-10">
+        <!-- progress section -->
+        <section class="container mx-auto gap-6 mb-12 text-center">
+            <div class="text-center border-t-1 border-b-1 border-dashed border-[#13131833] w-full flex flex-col items-center py-10 gap-6 mb-12">
+                <h2 class="font-extrabold text-4xl headline-color">Professional Hockeys Club</h2>
+                <p class="describe-color max-w-full text-justify md:text-center  md:max-w-[600px] ">Hockeys is a game which re-present your healthy body and healthy mind for the new generation gen-Z. Hockey is the best game in most counties which is believe in good health. </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 space-y-7 place-content-between w-full ">
+                <div class="progress-1">
+                    <div class="relative " >
+                        <div class="radial-progress absolute text-[#E7E7E8] z-3" style="--value:100">
+                        </div>
+                        <div class="radial-progress z-10  text-red-700" style="--value:87;" aria-valuenow="87" role="progressbar">87%</div>
+                    </div>
+                    <div class="space-y-4 mt-4">
+                        <h4 class="font-semibold text-2xl">Prayer Facility</h4>
+                        <p class="describe-color text-sm">you can take your pray in a way.</p>
+                    </div>
+                </div>
+                <div class="progress-2">
+                    <div class="relative " >
+                        <div class="radial-progress absolute text-[#E7E7E8] z-3" style="--value:100">
+                        </div>
+                        <div class="radial-progress z-10 text-[#49D293]" style="--value:95;" aria-valuenow="95" role="progressbar">95%</div>
+                    </div>
+                    <div class="gap-4 mt-4">
+                        <h4 class="font-semibold text-2xl">Serious Player</h4>
+                        <p class="describe-color text-sm">We hire some of player who has a lot of experience.</p>
+                    </div>
+                </div>
+                <div class="progress-3">
+                    <div class="relative " >
+                        <div class="radial-progress absolute text-[#E7E7E8] z-3" style="--value:100">
+                        </div>
+                        <div class="radial-progress z-10 text-[#FFB546]" style="--value:90;" aria-valuenow="90" role="progressbar">90%</div>
+                        
+                    </div>
+                    <div class="gap-4 mt-4">
+                        <h4 class="font-semibold text-2xl">Experienced Coach</h4>
+                        <p class="describe-color text-sm">We have some of experienced coach here.</p>
+                    </div>
+                </div>
+                <div class="progress-4">
+                    <div class="relative " >
+                        <div class="radial-progress absolute text-[#E7E7E8] z-3" style="--value:100">
+                        </div>
+                        <div class="radial-progress z-10 text-[#4C8DF1]" style="--value:80;" aria-valuenow="80" role="progressbar">80%</div>
+                        
+                    </div>
+                    <div class="gap-4 mt-4">
+                        <h4 class="font-semibold text-2xl">Training Ground</h4>
+                        <p class="describe-color text-sm">The ground which is used to take practice player is awesome.</p>
+                    </div>
+                </div>  
+            </div>
+        </section>
+
+        <!-- program section -->
+        <section class= " container mx-auto mt-10 gap-6 mb-12">
+            <div class="text-center border-t-1 border-b-1 border-dashed border-[#13131833] w-full flex flex-col items-center py-5 gap-6 mb-12">
+                <h2 class="font-extrabold text-4xl headline-color">Program Sections</h2>
+                <p class="describe-color max-w-[600px]">We arrange a game plan for a holidays routine. Let's come here to watch the game in live. there has 3 segmental parts of player.</p>
+            </div>
+            
+
+            <!-- programs parts -->
+             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+                <!-- junior player programs -->
+                <div class="relative md:h-[340px]">
+                    <div class="absolute -z-3 w-full h-full">
+                        <img src="Images/2.png" alt="" class="w-full h-full">
+                    </div>
+                    <div class="p-10 text-start text-white z-10 bg-[#13131880] w-full pr-10 md:pr-28 rounded-xl space-y-3 h-full flex flex-col justify-center md:justify-end">
+                       <h3 class="font-extrabold text-3xl">Junior Program</h3>
+                       <p class="">There has a lot of player who has completed their task with confident and with a great skilled.</p>
+                       <button class="btn btn-error text-white bold text-xl max-w-[200px]">Register Now!</button>
+                    </div>
+                </div>
+                <!-- teeneger player programs -->
+                <div class="relative md:h-[340px]">
+                    <div class="absolute -z-3 w-full h-full">
+                        <img src="Images/3.png" alt="" class="w-full h-full">
+                    </div>
+                    <div class="p-10 text-start text-white z-10 bg-[#13131880] w-full pr-10 md:pr-28 rounded-xl space-y-3 h-full flex flex-col justify-center md:justify-end">
+                       <h3 class="font-extrabold text-3xl">Teenager Program</h3> 
+                       <p class="">There has a lot of player who has completed their task with confident and with a great skilled. All the teenager player who played good will be available here to be hire.</p>
+                       <button class="btn btn-error text-white bold text-xl max-w-[200px]">Register Now!</button>
+                    </div>
+                </div>
+                <!-- professional program -->
+                <div class="relative w-full md:h-[450px] md:col-span-2">
+                    <div class="absolute -z-3 w-full h-full">
+                        <img src="Images/3.png" alt="" class="w-full h-full">
+                    </div>
+                    <div class="p-10 text-start text-white z-10 bg-[#13131880] w-full pr-10 md:pr-56 rounded-2xl space-y-3 h-full flex flex-col  justify-center md:justify-end">
+                       <h3 class="font-extrabold text-3xl">Professional Program</h3> 
+                       <p class="">There has a lot of player who has completed their task with confident and with a great skilled. </p>
+                       <button class="btn btn-error text-white bold text-xl max-w-[200px]">Register Now!</button>
+                    </div>
+                </div>
+                
+             </div>
+        </section>
+
+        <!-- our new products section -->
+        <section class="gap-6 mt-20 mb-12">
+            <div class="text-center border-t-1 border-b-1 border-dashed border-[#13131833] w-full flex flex-col items-center p-10 gap-6 mb-12">
+                <h2 class="font-extrabold text-2xl md:text-4xl headline-color">Our New Products</h2>
+                <p class="describe-color max-w-[600px]">We have a lot of products for sell which is new collection ever. All of you known that every game has own dressup and protections.  </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 ">
+                <!-- products 1 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 border-[#1313181A] border-1 p-5 md:p-7 gap-5 rounded-lg items-center justify-items-center">
+                    <div class="w-full">
+                        <img class="w-full" src="images/5.png" alt="">
+                    </div>
+                    <div class="col-span-2 space-y-2">
+
+                        <div class="flex justify-between text-[#13131880] mr-20">
+                            <div class="flex gap-1">
+                                <div class=" rating gap-1">
+                                    <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                                </div>
+                                <h6 class="text-base">5.0</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <img src="Images/Frame.png" alt="">
+                                <h6 class="text-base">20</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <h6 class="text-base">200</h6>
+                                <div class="rating">
+                                    <input type="radio" name="rating-3" class="mask mask-heart bg-red-400" aria-label="1 star" />
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-extrabold text-xl">World Class Dressup Football</h3>
+                        <p class="describe-color">World football dress will be available here. Let's come here!</p>
+                        <div class="flex-col md:flex-row md:justify-between md:items-center">
+                            <h4 class="font-extrabold text-lg text-[#FF4240]">Price: 22.00$</h4>
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#89898B" viewBox="0 0 24 24">
+                                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 
+                                        0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 
+                                        14.26l.03.01L7.9 16h8.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 
+                                        1 0 00-.88-1.48H6.21l-.94-2H2v2h2l3.6 7.59-.44.67z"/>
+                                </svg>
+                                <h4 class="font-extrabold text-base text-[#89898B] ">Delivery Fee: Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- products 2 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 border-[#1313181A] border-1 p-5 md:p-7 gap-5 rounded-lg items-center">
+                    <div class="w-full">
+                        <img class="w-full" src="images/6.png" alt="">
+                    </div>
+                    <div class="col-span-2 space-y-2">
+                        <div class="flex justify-between text-[#13131880] mr-20">
+                            <div class="flex gap-1">
+                                <div class=" rating gap-1">
+                                    <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                                </div>
+                                <h6 class="text-base">5.0</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <img src="Images/Frame.png" alt="">
+                                <h6 class="text-base">20</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <h6 class="text-base">200</h6>
+                                <div class="rating">
+                                    <input type="radio" name="rating-3" class="mask mask-heart bg-red-400" aria-label="1 star" />
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-extrabold text-xl">World Class Football</h3>
+                        <p class="describe-color">World football dress will be available here. Let's come here!</p>
+                        <div class="flex-col md:flex-row md:justify-between md:items-center">
+                            <h4 class="font-extrabold text-lg text-[#FF4240]">Price: 26.00$</h4>
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#89898B" viewBox="0 0 24 24">
+                                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 
+                                        0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 
+                                        14.26l.03.01L7.9 16h8.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 
+                                        1 0 00-.88-1.48H6.21l-.94-2H2v2h2l3.6 7.59-.44.67z"/>
+                                </svg>
+                                <h4 class="font-extrabold text-base text-[#89898B] ">Delivery Fee: Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- products 3 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 border-[#1313181A] border-1 p-5 md:p-7 gap-5 rounded-lg items-center">
+                    <div class="w-full">
+                        <img class="w-full" src="images/7.png" alt="">
+                    </div>
+                    <div class="col-span-2 space-y-2">
+                        <div class="flex justify-between text-[#13131880] mr-20">
+                            <div class="flex gap-1">
+                                <div class=" rating gap-1">
+                                    <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                                </div>
+                                <h6 class="text-base">5.0</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <img src="Images/Frame.png" alt="">
+                                <h6 class="text-base">20</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <h6 class="text-base">200</h6>
+                                <div class="rating">
+                                    <input type="radio" name="rating-3" class="mask mask-heart bg-red-400" aria-label="1 star" />
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-extrabold text-xl">World Class Helmet Hokeys</h3>
+                        <p class="describe-color">World football dress will be available here. Let's come here!</p>
+                        <div class="flex-col md:flex-row md:justify-between md:items-center">
+                            <h4 class="font-extrabold text-lg text-[#FF4240]">Price: 22.00$</h4>
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#89898B" viewBox="0 0 24 24">
+                                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 
+                                        0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 
+                                        14.26l.03.01L7.9 16h8.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 
+                                        1 0 00-.88-1.48H6.21l-.94-2H2v2h2l3.6 7.59-.44.67z"/>
+                                </svg>
+                                <h4 class="font-extrabold text-base text-[#89898B] ">Delivery Fee: Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- products 4 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 border-[#1313181A] border-1 p-5 md:p-7 gap-5 rounded-lg items-center">
+                    <div class="w-full">
+                        <img class="w-full" src="images/8.png" alt="">
+                    </div>
+                    <div class="col-span-2 space-y-2">
+
+                        <div class="flex justify-between text-[#13131880] mr-20">
+                            <div class="flex gap-1">
+                                <div class=" rating gap-1">
+                                    <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                                </div>
+                                <h6 class="text-base">5.0</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <img src="Images/Frame.png" alt="">
+                                <h6 class="text-base">20</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <h6 class="text-base">200</h6>
+                                <div class="rating">
+                                    <input type="radio" name="rating-3" class="mask mask-heart bg-red-400" aria-label="1 star" />
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-extrabold text-xl">World Class Dressup Football</h3>
+                        <p class="describe-color">World football dress will be available here. Let's come here!</p>
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center">
+                            <h4 class="font-extrabold text-lg text-[#FF4240]">Price: 22.00$</h4>
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#89898B" viewBox="0 0 24 24">
+                                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 
+                                        0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 
+                                        14.26l.03.01L7.9 16h8.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 
+                                        1 0 00-.88-1.48H6.21l-.94-2H2v2h2l3.6 7.59-.44.67z"/>
+                                </svg>
+                                <h4 class="font-extrabold text-base text-[#89898B] ">Delivery Fee: Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- products 5 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 border-[#1313181A] border-1 p-5 md:p-7 gap-5 rounded-lg items-center">
+                    <div class="w-full">
+                        <img class="w-full" src="images/9.png" alt="">
+                    </div>
+                    <div class="col-span-2 space-y-2">
+                        <div class="flex justify-between text-[#13131880] mr-20">
+                            <div class="flex gap-1">
+                                <div class=" rating gap-1">
+                                    <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                                </div>
+                                <h6 class="text-base">5.0</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <img src="Images/Frame.png" alt="">
+                                <h6 class="text-base">20</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <h6 class="text-base">200</h6>
+                                <div class="rating">
+                                    <input type="radio" name="rating-3" class="mask mask-heart bg-red-400" aria-label="1 star" />
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-extrabold text-xl">WorldCup Helmet</h3>
+                        <p class="describe-color">World cricket helmet will be available here. Let's come here!</p>
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center">
+                            <h4 class="font-extrabold text-lg text-[#FF4240]">Price: 25.00$</h4>
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#89898B" viewBox="0 0 24 24">
+                                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 
+                                        0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 
+                                        14.26l.03.01L7.9 16h8.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 
+                                        1 0 00-.88-1.48H6.21l-.94-2H2v2h2l3.6 7.59-.44.67z"/>
+                                </svg>
+                                <h4 class="font-extrabold text-base text-[#89898B] ">Delivery Fee: Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- products 6 -->
+                <div class="grid grid-cols-1 md:grid-cols-3 border-[#1313181A] border-1 p-5 md:p-7 gap-5 rounded-lg items-center">
+                    <div class="w-full">
+                        <img class="w-full" src="images/10.png" alt="">
+                    </div>
+                    <div class="col-span-2 space-y-2">
+
+                        <div class="flex justify-between text-[#13131880] mr-20">
+                            <div class="flex gap-1">
+                                <div class=" rating gap-1">
+                                    <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                                </div>
+                                <h6 class="text-base">5.0</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <img src="Images/Frame.png" alt="">
+                                <h6 class="text-base">20</h6>
+                            </div>
+                            <div class="flex gap-1">
+                                <h6 class="text-base">200</h6>
+                                <div class="rating">
+                                    <input type="radio" name="rating-3" class="mask mask-heart bg-red-400" aria-label="1 star" />
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-extrabold text-xl">WorldCup Football</h3>
+                        <p class="describe-color">World football dress will be available here. Let's come here!</p>
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center">
+                            <h4 class="font-extrabold text-lg text-[#FF4240]">Price: 29.00$</h4>
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#89898B" viewBox="0 0 24 24">
+                                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 
+                                        0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 
+                                        14.26l.03.01L7.9 16h8.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 
+                                        1 0 00-.88-1.48H6.21l-.94-2H2v2h2l3.6 7.59-.44.67z"/>
+                                </svg>
+                                <h4 class="font-extrabold text-base text-[#89898B] ">Delivery Fee: Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- clients quention -->
+        <section class="mt-20 mb-12 gap-6">
+            <div class="text-center border-t-1 border-b-1 border-dashed border-[#13131833] w-full flex flex-col items-center md:p-10 gap-6 mb-12">
+                <h2 class="font-extrabold text-4xl headline-color">Clients Question</h2>
+                <p class="describe-color max-w-[600px]">Clients has a lot of question. It's help to know about our self. Let's make it a section for the preparation of youself.</p>
+            </div>
+
+            <!-- clients-->
+            <div class="flex flex-col md:flex-row gap-10 border-1 rounded-lg border-[#1313181A] p-8">
+                <img src="Images/11.png" alt="">
+                <!--questions -->
+                <div class="flex flex-col justify-between">
+                    <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                        <input type="radio" name="my-accordion-3" checked="checked" />
+                        <div class="collapse-title font-semibold">Our Equipment</div>
+                        <div class="collapse-content text-sm">We have all of the equipment that need for a player.This is a main think of a game. We need to all of this which is available for me. </div>
+                    </div>
+                    <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title font-semibold">Hokey Training</div>
+                        <div class="collapse-content text-sm">We have all of the equipment that need for a player.This is a main think of a game. We have few best trainer at all.</div>
+                    </div>
+                    <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title font-semibold">Private Lessons</div>
+                        <div class="collapse-content text-sm">We have all of the equipment that need for a player.This is a main think of a game. We need to all of this which is available for me.</div>
+                    </div>
+                    <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title font-semibold">Ski Touring</div>
+                        <div class="collapse-content text-sm">We have all of the equipment that need for a player.This is a main think of a game. We need to all of this which is available for me..</div>
+                    </div>
+                    <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title font-semibold">Booking</div>
+                        <div class="collapse-content text-sm">We have all of the equipment that need for a player.This is a main think of a game. booking is a main part for the games.</div>
+                    </div>
+                    <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title font-semibold">Pricings</div>
+                        <div class="collapse-content text-sm">We have all of the equipment that need for a player.Price will be here in your comfort.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- get in touch section -->
+        <section class="mt-20 mb-12 gap-6">
+            <div class="text-center border-t-1 border-b-1 border-dashed border-[#13131866] w-full flex flex-col items-center md:p-10 gap-6 mb-12">
+                <h2 class="font-extrabold text-4xl headline-color">Get In Touch</h2>
+                <p class="describe-color max-w-[600px]">You have to sign in here for better services. You have to sign in here and need to know about our website..</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+                <div class="p-3 md:p-8 border-1 border-[#1313181A] rounded-2xl space-y-6 md:col-span-2 ">
+                    <div class="bg-[#BCED6D1A] p-8 rounded-2xl">
+                        <img src="Images/Group 1171275317.png" alt="">
+                        <div class="mt-6">
+                            <h6 class="text-[#13131866]">Number</h6>
+                            <h5 class="font-bold text-xl"> +880 01765-213478</h5>
+                        </div>
+                    </div>
+                    <div class="bg-[#FDDD5F1A] p-8 rounded-2xl">
+                        <img src="images/Group 1171275318.png" alt="">
+                        <div class="mt-6">
+                            <h6 class="text-[#13131866]">Email</h6>
+                            <h5 class="font-bold text-xl"> rashelrana4006@gmail.com</h5>
+                        </div>
+                    </div>
+                    <div class="bg-[#629CF31A] p-8 rounded-2xl">
+                        <img src="Images/Group 1171275321.png" alt="">
+                        <div class="mt-6">
+                            <h6 class="text-[#13131866]">Address</h6>
+                            <h5 class="font-bold text-xl"> Arappur bus-stand, Jhenaidah.</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 rounded-2xl gap-x-6 md:col-span-3 content-between p-2 space-y-6">
+                    <div class="space-y-4 w-full"> 
+                        <h3 class="font-bold text-xl ">Your Name</h3>
+                        <input class="w-full p-6 bg-[#13131808] text-black outline-0 border-0 rounded-lg" type="email" name="" id="" placeholder="Enter your full name">
+                    </div>
+                    <div class="space-y-4 w-full"> 
+                        <h3 class="font-bold text-xl ">Your Email</h3>
+                        <input class="w-full p-6 bg-[#13131808] text-black outline-0 border-0 rounded-lg" type="email" name="" id="" placeholder="Enter your email">
+                    </div>
+                    <div class="space-y-4 w-full"> 
+                        <h3 class="font-bold text-xl ">Subject</h3>
+                        <input class="w-full p-6 bg-[#13131808] text-black outline-0 border-0 rounded-lg" type="email" name="" id="" placeholder="Enter your subject">
+                    </div>
+                    <div class="space-y-4 w-full"> 
+                        <h3 class="font-bold text-xl ">Phone Number</h3>
+                        <input class="w-full p-6 bg-[#13131808] text-black outline-0 border-0 rounded-lg" type="email" name="" id="" placeholder="Enter your phone number">
+                    </div>
+                    <div class="space-y-4 w-full md:col-span-2"> 
+                        <h3 class="font-bold text-xl">Message</h3>
+                        <input class="h-[300px] w-full p-6 bg-[#13131808] text-black outline-0 border-0 rounded-lg" type="email" name="" id="" placeholder="write your message">
+                    </div>
+                    <button class="btn btn-danger bg-[#FF4240] text-white mdcol-span-2 h-[55px] rounded-lg">Send Message</button>
+                </div>
+                <div class="bg-[#13131808] rounded-lg md:col-span-5 flex flex-col items-center gap-6 p-9 mt-10">
+                    <h3 class="text-2xl font-extrabold ">Social Media</h3>
+                    <div class="flex gap-6">
+                        <img src="Images/twitter.png " alt="">
+                        <img src="Images/facebook.png" alt="">
+                        <img src="Images/instagram.png" alt="">
+                        <img src="Images/git.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-black text-white grid grid-cols-2 md:grid-cols-5 p-10 md:p-24 justify-items-center text-center md:text-start gap-10 ">
+        <!-- get in touch -->
+        <div class="touch md:pr-32 space-y-7 col-span-2  flex flex-col items-center md:items-start">
+            <h3 class="text-3xl font-extrabold">Get In Touch</h3>
+            <p class="text-[#FFFFFF99] font-bold text base">this is get in touch for the man in a days. This is very for the man of the work. When there has a great</p>
+            <div class="flex gap-5 items-center">
+                <img src="Images/email.png" alt="">
+                <p class="text-[#FFFFFFCC] ">hockeys@support.com</p>
+            </div>
+            <div class="flex gap-5 items-center">
+                <img src="Images/phone.png" alt="">
+                <p class="text-[#FFFFFFCC]">(+880) 1918 88 05 14</p>
+            </div>
+        </div>
+        <!-- company -->
+         <div class="space-y-7 text-center">
+            <h3 class="text-lg font-bold ">Company</h3>
+            <ul class="text-[#FFFFFF99] space-y-4">
+                <li>About us</li>
+                <li>Leadership</li>
+                <li>Careers</li>
+                <li>News and Article</li>
+                <li>Legal Notice</li>
+            </ul>
+         </div>
+         <!-- support -->
+          <div class="space-y-7 text-center">
+                <h3 class="text-lg font-bold ">Support</h3>
+                <ul class="text-[#FFFFFF99] space-y-4">
+                    <li>HelpCenter</li>
+                    <li>FAQ</li>
+                    <li>Ticket Support</li>
+                    <li>Contact Us</li>
+                    <li>Numbers</li>
+                </ul>
+          </div>
+          <!-- services -->
+           <div class="space-y-7 col-span-2 md:col-span-1 text-center">
+                <h3 class="text-lg font-bold ">Services</h3>
+                <ul class="text-[#FFFFFF99] space-y-4">
+                    <li>Academy</li>
+                    <li>Group Lesson</li>
+                    <li>Private Lesson</li>
+                    <li>Hockeys for kids</li>
+                    <li>Hockeys for adult</li>
+                </ul>
+           </div>
+
+    </footer>
+</body>
+</html>
